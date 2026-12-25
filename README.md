@@ -34,26 +34,7 @@ The analysis identified four main findings:
 These findings provide opportunities for more targeted customer segmentation, product promotions, and marketing campaign strategies.
 
 ### Dashboard Preview 
-<!-- Example: ![Customer Personality Dashboard](dashboard/dashboard_preview.jpg) -->
-
-### Repository Structure
-Customer-Personality-Analysis/
-│
-├── data/
-│   ├── raw_data
-│   └── cleaned_data
-│
-├── dashboard/
-│   ├── Customer_Personality_Dashboard.xlsx
-│   └── dashboard_preview.jpg
-│
-├── documentation/
-│   ├── data_dictionary.md
-│   ├── cleaning_log.md
-│   ├── eda_summary.md
-│   └── insights_and_recommendations.md
-│
-└── README.md
+<img width="408" height="604" alt="image" src="https://github.com/user-attachments/assets/0ec6fcd6-6cc7-4769-bb61-ad51c625fb6f" />
 
 ### Limitations 
 - The dataset contains customer-level summarized information, not individual transaction records.
