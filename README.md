@@ -34,7 +34,7 @@ The analysis identified four main findings:
 These findings provide opportunities for more targeted customer segmentation, product promotions, and marketing campaign strategies.
 
 ### Dashboard Preview 
-dashboard/dashboard_preview.jpg
+<!-- Example: ![Customer Personality Dashboard](dashboard/dashboard_preview.jpg) -->
 
 ### Repository Structure
 Customer-Personality-Analysis/
